@@ -37,7 +37,6 @@ export default function Order() {
       <div style={{ marginLeft: "240px", padding: "20px" }}>
         <h2>Place Your Order</h2>
 
-        {/* Add New Order Form */}
         <div style={{ display: "flex", gap: "10px", marginBottom: "20px", flexWrap: "wrap" }}>
           <TextField
             label="Product Name"
@@ -67,7 +66,6 @@ export default function Order() {
           </Button>
         </div>
 
-        {/* Orders Table */}
         <TableContainer component={Paper} style={{ boxShadow: "0 4px 12px rgba(0,0,0,0.1)" }}>
           <Table>
             <TableHead style={{ backgroundColor: "#1976d2" }}>
@@ -93,12 +91,12 @@ export default function Order() {
           </Table>
         </TableContainer>
 
-        {/* Total Amount */}
+
         <div style={{ marginTop: "20px", textAlign: "right", fontSize: "18px", fontWeight: "bold" }}>
           Total Amount: ₹{orders.reduce((acc, o) => acc + o.price * o.quantity, 0)}
         </div>
 
-        {/* Submit Button */}
+
         <div style={{ marginTop: "20px", textAlign: "right" }}>
           <Button variant="contained" color="secondary">
             Submit Orders

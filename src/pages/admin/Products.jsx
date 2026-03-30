@@ -1,4 +1,4 @@
-import React, { useState } from "react"; // ✅ React import included
+import React, { useState } from "react"; 
 import Sidebar from "../../components/Sidebar";
 import {
   Table, TableBody, TableCell, TableContainer, TableHead, TableRow,
@@ -29,7 +29,7 @@ export default function Products() {
     { id: 20, name: "Lemonade", price: 120, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyk8Vs1ytFLhX_2ctZ2DltALKeSDtnfk0Jtg&s" },
   ]);
 
-  // Delete handler example
+  
   const handleDelete = (id) => {
     setProducts(prev => prev.filter(p => p.id !== id));
   };

@@ -42,7 +42,6 @@ export default function AdminDashboard() {
       }}>
         <Typography variant="h4" gutterBottom>Admin Dashboard</Typography>
 
-        {/* Summary Cards */}
         <Grid container spacing={3}>
           <Grid item xs={12} sm={4}>
             <Card style={{ backgroundColor: "#1976d2", color: "#fff" }}>
@@ -70,7 +69,6 @@ export default function AdminDashboard() {
           </Grid>
         </Grid>
 
-        {/* Branches Table */}
         <Typography variant="h5" style={{ marginTop: "30px" }}>Branches</Typography>
         <TableContainer component={Paper} style={{
           marginBottom: "30px",
@@ -104,7 +102,6 @@ export default function AdminDashboard() {
           </Table>
         </TableContainer>
 
-        {/* Products Table */}
         <Typography variant="h5">Products</Typography>
         <TableContainer component={Paper} style={{
           marginBottom: "30px",
@@ -144,7 +141,6 @@ export default function AdminDashboard() {
           </Table>
         </TableContainer>
 
-        {/* Offers Table */}
         <Typography variant="h5">Offers</Typography>
         <TableContainer component={Paper} style={{
           boxShadow: "0 4px 12px rgba(0,0,0,0.1)",

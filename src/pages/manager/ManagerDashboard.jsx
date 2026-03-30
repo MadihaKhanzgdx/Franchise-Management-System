@@ -16,7 +16,6 @@ import {
 } from "@mui/material";
 
 export default function ManagerDashboard() {
-  // Employees State - ✅ Already correct
   const [employees, setEmployees] = useState([
     { id: 1, name: "Ali Khan", role: "Cashier" },
     { id: 2, name: "Sara Ahmed", role: "Chef" },
@@ -35,10 +34,8 @@ export default function ManagerDashboard() {
     { id: 3, customer: "Ahmed", product: "Cold Drink", status: "Pending" },
   ]);
 
-  // ✅ Add these handler functions to make buttons functional
   const handleEditEmployee = (id) => {
     console.log("Edit employee:", id);
-    // Add your edit logic here
   };
 
   const handleRemoveEmployee = (id) => {
@@ -73,7 +70,6 @@ export default function ManagerDashboard() {
           Manager Dashboard
         </Typography>
 
-        {/* Summary Cards */}
         <Grid container spacing={3} sx={{ mt: 2 }}>
           <Grid item xs={12} sm={4}>
             <Card sx={{ bgcolor: "#1976d2", color: "#fff" }}>
@@ -101,7 +97,6 @@ export default function ManagerDashboard() {
           </Grid>
         </Grid>
 
-        {/* Employees Table */}
         <Typography variant="h5" sx={{ mt: 4, mb: 1 }}>
           Employees ({employees.length})
         </Typography>
@@ -148,7 +143,6 @@ export default function ManagerDashboard() {
           </Table>
         </TableContainer>
 
-        {/* Inventory Table */}
         <Typography variant="h5" sx={{ mb: 1 }}>
           Inventory ({inventory.length})
         </Typography>
@@ -195,7 +189,6 @@ export default function ManagerDashboard() {
           </Table>
         </TableContainer>
 
-        {/* Orders Table */}
         <Typography variant="h5" sx={{ mb: 1 }}>
           Orders ({orders.length})
         </Typography>

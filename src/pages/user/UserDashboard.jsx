@@ -1,7 +1,7 @@
 import Sidebar from "../../components/Sidebar";
 
 export default function UserDashboard() {
-  // 30 sample products with images
+ 
   const products = [
     { id: 1, name: "Zinger Burger", price: 450, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6G52Co8FCKdUL779h7OWmBjWLd64E05y4iQ&s" },
     { id: 2, name: "Fries", price: 150, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhyyK3vkbwa4btTbtFuWYAv3BRSFhLIIdQmA&s" },
@@ -41,7 +41,7 @@ export default function UserDashboard() {
       <div style={{ marginLeft: "240px", padding: "20px" }}>
         <h2>User Dashboard</h2>
 
-        {/* Products Grid */}
+
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(200px, 1fr))", gap: "20px", marginTop: "20px" }}>
           {products.map(product => (
             <div key={product.id} style={{ border: "1px solid #1976d2", borderRadius: "8px", overflow: "hidden", background: "#fff" }}>
